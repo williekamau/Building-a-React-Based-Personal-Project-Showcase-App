@@ -1,0 +1,67 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "ElectroHub",
+      "description": "Your one-stop shop for quality electronics.",
+      "phone_number": "0712345678"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "HP Laptop",
+      "description": "HP laptop with 8GB RAM and 512GB SSD.",
+      "category": "Computers",
+      "price": 65000,
+      "quantity": 10,
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTYlBiZTWPuhZ-UXPvGhjc9LdJpW4WxQtNXNUAHEuPaLx_wdChAVNfRFcpHFiGU9LFnC9K76_eE8MEt0mTZEUh2890_1qXv2GKFpLpiDAVQm_u-5ed3OCrrbs2kFr83fsKZ7zXS6eM&usqp=CAc"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy Phone",
+      "description": "Smartphone with an excellent camera and reliable performance.",
+      "category": "Phones",
+      "price": 45000,
+      "quantity": 15,
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTVJXLZpfMrL_EXCtpN0kgE8vw83LgwPM9gIsnGbCHQNvCvWZVpXiuJgeU1shJuTOSxMDly26t-aC16YEDw5YANQt8ppkwkgn44GkQpzrU&usqp=CAc"
+    },
+    {
+      "id": "3",
+      "name": "Wireless Headphones",
+      "description": "Bluetooth headphones with noise cancellation.",
+      "category": "Accessories",
+      "price": 5500,
+      "quantity": 20,
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSx_pdY67X1Qyq5d4cEWwDoHLUGu4oQTru9_o_StyhLLXw2sjjkwqvLULNCds5gbuLh848ctvbotgI11dvLq8HnPS6obFSTI-W5677if0MFw3h6YlZn6qQCo7kn4oTcKwk1uVFXwWZ2tUw&usqp=CAc"
+    },
+    {
+      "id": "4",
+      "name": "Dell Monitor",
+      "description": "24-inch Full HD computer monitor.",
+      "category": "Computers",
+      "price": 18000,
+      "quantity": 8,
+      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSyLpYuvWAq7SJKOdSMvMwMlguuZgmFw931YKNgv6TLPQe3EdcV6zqPMJlf2N-a6RT7HgqLj3AAlUIfs7WN_j-uXakCCpXZ9CbzagJ7uik1oiTAIqROuF5wT6D7ysLdO7hLNWNzNA&usqp=CAc"
+    },
+    {
+      "name": "TECNO CAMON 50",
+      "description": " TECNO CAMON 50 is a budget-friendly camera phone with 56 AI features, a 6,500 mAh battery, and IP68/IP69K durability.",
+      "category": "Phones",
+      "price": 49999,
+      "quantity": 12,
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRg32xpkuuvyGJyQvp5RAnJ00LXjQYgOF2Ad2CA-iUNaQaW414NtKj6SBis59CgzI745JKejFBs67C60oNrooOe9t5SCnqyGf9em9sQSr9xphMcfhdxL9vNbIfhOsYfWTfmaJMUm5U&usqp=CAc",
+      "id": "6FaT93UDENI"
+    },
+    {
+      "name": "SAMSUNG S26 ultra",
+      "description": "Built around a 200 MP Wide camera sensor and enhanced by our ProVisual Engine, Galaxy S26 Ultra is engineered to capture the finest details",
+      "category": "Phones",
+      "price": 169999,
+      "quantity": 5,
+      "image": "https://phoneshopkenya.co.ke/wp-content/uploads/2026/01/Samsung-Galaxy-S26-ultra-Black-600x352.webp",
+      "id": "7bFkQlPGfj0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
