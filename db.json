@@ -1,3 +1,4 @@
+
 {
   "store_info": [
     {
@@ -45,23 +46,22 @@
       "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSyLpYuvWAq7SJKOdSMvMwMlguuZgmFw931YKNgv6TLPQe3EdcV6zqPMJlf2N-a6RT7HgqLj3AAlUIfs7WN_j-uXakCCpXZ9CbzagJ7uik1oiTAIqROuF5wT6D7ysLdO7hLNWNzNA&usqp=CAc"
     },
     {
+      "id": "6FaT93UDENI",
       "name": "TECNO CAMON 50",
-      "description": " TECNO CAMON 50 is a budget-friendly camera phone with 56 AI features, a 6,500 mAh battery, and IP68/IP69K durability.",
+      "description": "TECNO CAMON 50 is a budget-friendly camera phone with 56 AI features, a 6,500 mAh battery, and IP68/IP69K durability.",
       "category": "Phones",
       "price": 49999,
       "quantity": 12,
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRg32xpkuuvyGJyQvp5RAnJ00LXjQYgOF2Ad2CA-iUNaQaW414NtKj6SBis59CgzI745JKejFBs67C60oNrooOe9t5SCnqyGf9em9sQSr9xphMcfhdxL9vNbIfhOsYfWTfmaJMUm5U&usqp=CAc",
-      "id": "6FaT93UDENI"
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRg32xpkuuvyGJyQvp5RAnJ00LXjQYgOF2Ad2CA-iUNaQaW414NtKj6SBis59CgzI745JKejFBs67C60oNrooOe9t5SCnqyGf9em9sQSr9xphMcfhdxL9vNbIfhOsYfWTfmaJMUm5U&usqp=CAc"
     },
     {
+      "id": "7bFkQlPGfj0",
       "name": "SAMSUNG S26 ultra",
       "description": "Built around a 200 MP Wide camera sensor and enhanced by our ProVisual Engine, Galaxy S26 Ultra is engineered to capture the finest details",
       "category": "Phones",
       "price": 169999,
       "quantity": 5,
-      "image": "https://phoneshopkenya.co.ke/wp-content/uploads/2026/01/Samsung-Galaxy-S26-ultra-Black-600x352.webp",
-      "id": "7bFkQlPGfj0"
+      "image": "https://phoneshopkenya.co.ke/wp-content/uploads/2026/01/Samsung-Galaxy-S26-ultra-Black-600x352.webp"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
